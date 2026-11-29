@@ -1,14 +1,13 @@
 <!-- PORTFOLIO:META:START
 {
   "order": 1,
-  "title": "EvalIQ",
-  "subtitle": "Academic Evaluation Platform",
+  "title": "Project Name",
+  "subtitle": "Short tagline",
   "timeframe": "2026",
   "span": "2x1",
-  "previewType": "playground",
-  "playgroundId": "mcp",
-  "skills": ["Next.js", "TypeScript", "Supabase", "Tailwind CSS"]
-}
+  "previewType": "iframe",
+  "liveUrl": "https://your-project-url.vercel.app",
+  "skills": ["React", "TypeScript"]
 PORTFOLIO:META:END -->
 
 <!-- PORTFOLIO:START -->
