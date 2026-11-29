@@ -4,7 +4,7 @@
   "title": "EvalIQ",
   "subtitle": "Academic Evaluation Platform",
   "timeframe": "2026",
-  "span": "2x1",
+  "span": "1x1",
   "previewType": "iframe",
   "liveUrl": "https://portfolio-ivory-seven-vagn3ayv58.vercel.app",
   "skills": ["React", "TypeScript"]
