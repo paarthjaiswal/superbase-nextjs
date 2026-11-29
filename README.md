@@ -1,14 +1,14 @@
 <!-- PORTFOLIO:META:START
 {
   "order": 1,
-  "title": "Project Name",
-  "subtitle": "Short tagline",
+  "title": "EvalIQ",
+  "subtitle": "Academic Evaluation Platform",
   "timeframe": "2026",
   "span": "2x1",
   "previewType": "iframe",
-  "liveUrl": "https://your-project-url.vercel.app",
+  "liveUrl": "https://your-actual-deployed-app.vercel.app",
   "skills": ["React", "TypeScript"]
-  }
+}
 PORTFOLIO:META:END -->
 
 <!-- PORTFOLIO:START -->
