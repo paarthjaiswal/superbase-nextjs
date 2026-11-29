@@ -1,3 +1,26 @@
+<!-- PORTFOLIO:META:START
+{
+  "order": 1,
+  "title": "EvalIQ",
+  "subtitle": "Academic Evaluation Platform",
+  "timeframe": "2026",
+  "span": "2x1",
+  "previewType": "playground",
+  "playgroundId": "mcp",
+  "skills": ["Next.js", "TypeScript", "Supabase", "Tailwind CSS"]
+}
+PORTFOLIO:META:END -->
+
+<!-- PORTFOLIO:START -->
+<!-- PORTFOLIO:PROBLEM:START -->
+Manual project allocation and grading across student cohorts creates slow feedback loops and inconsistent evaluation rubrics.
+<!-- PORTFOLIO:PROBLEM:END -->
+
+<!-- PORTFOLIO:OUTCOME:START -->
+Built a dual-dashboard academic evaluation platform with Next.js App Router, Supabase RBAC, and automated grading desk checks.
+<!-- PORTFOLIO:OUTCOME:END -->
+<!-- PORTFOLIO:END -->
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
