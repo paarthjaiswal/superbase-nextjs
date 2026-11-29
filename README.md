@@ -6,7 +6,7 @@
   "timeframe": "2026",
   "span": "2x1",
   "previewType": "iframe",
-  "liveUrl": "https://your-actual-deployed-app.vercel.app",
+  "liveUrl": "https://portfolio-ivory-seven-vagn3ayv58.vercel.app",
   "skills": ["React", "TypeScript"]
 }
 PORTFOLIO:META:END -->
