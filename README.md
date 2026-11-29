@@ -8,6 +8,7 @@
   "previewType": "iframe",
   "liveUrl": "https://your-project-url.vercel.app",
   "skills": ["React", "TypeScript"]
+  }
 PORTFOLIO:META:END -->
 
 <!-- PORTFOLIO:START -->
