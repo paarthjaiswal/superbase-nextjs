@@ -1,6 +1,6 @@
 <!-- PORTFOLIO:META:START
 {
-  "order": 1,
+  "order": 99,
   "title": "EvalIQ",
   "subtitle": "Academic Evaluation Platform",
   "timeframe": "2026",
