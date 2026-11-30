@@ -14,9 +14,7 @@ PORTFOLIO:META:END -->
 <!-- PORTFOLIO:START -->
 <!-- PORTFOLIO:PROBLEM:START -->
 Manual project allocation and grading across student cohorts creates slow feedback loops and inconsistent evaluation rubrics.
-<!-- PORTFOLIO:PROBLEM:END -->
-
-<!-- PORTFOLIO:OUTCOME:START -->
+wgaehjsmutygtdfsedq3e4g5hyxujmhcgfbdvew4fghdxfu,fmcydstrgfwe4gtsyumf,kjhdunybtrve
 Built a dual-dashboard academic evaluation platform with Next.js App Router, Supabase RBAC, and automated grading desk checks.
 <!-- PORTFOLIO:OUTCOME:END -->
 <!-- PORTFOLIO:END -->
